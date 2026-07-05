@@ -56,7 +56,6 @@ class BukuAdapter(private val onItemClick: (Buku) -> Unit) :
                 
                 val context = root.context
                 
-                // Consistency: Use book ID to determine icon and color
                 val iconIndex = Math.abs(buku.id_buku) % bookIcons.size
                 val colorIndex = Math.abs(buku.id_buku) % iconBackgrounds.size
                 

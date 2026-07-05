@@ -7,14 +7,12 @@ import kotlinx.coroutines.flow.Flow
 
 @Dao
 interface PustakaDao {
-    // Kategori CRUD
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertKategori(kategori: Kategori)
 
     @Query("SELECT * FROM Kategori")
     fun getAllKategori(): Flow<List<Kategori>>
 
-    // Buku CRUD
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertBuku(buku: Buku)
 

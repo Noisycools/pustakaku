@@ -68,14 +68,12 @@ class AddEditActivity : AppCompatActivity() {
                 binding.etAuthor.setText(it.penulis)
                 binding.etYear.setText(it.tahun_terbit.toString())
                 
-                // Set status chip
                 when (it.status_baca) {
                     "Wishlist" -> binding.chipWishlist.isChecked = true
                     "Membaca" -> binding.chipReading.isChecked = true
                     "Selesai" -> binding.chipFinished.isChecked = true
                 }
                 
-                // Set category spinner
                 val categoryIndex = kategoriList.indexOfFirst { k -> k.id_kategori == it.id_kategori }
                 if (categoryIndex != -1) {
                     binding.spinnerCategory.setSelection(categoryIndex)

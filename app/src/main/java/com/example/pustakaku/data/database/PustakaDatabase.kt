@@ -44,7 +44,6 @@ abstract class PustakaDatabase : RoomDatabase() {
             INSTANCE?.let { database ->
                 scope.launch(Dispatchers.IO) {
                     val dao = database.pustakaDao()
-                    // Pre-populate Kategori
                     dao.insertKategori(Kategori(nama_kategori = "Fiksi"))
                     dao.insertKategori(Kategori(nama_kategori = "Non-Fiksi"))
                     dao.insertKategori(Kategori(nama_kategori = "Pendidikan"))

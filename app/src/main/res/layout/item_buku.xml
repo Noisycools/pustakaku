@@ -15,7 +15,6 @@
         android:layout_height="wrap_content"
         android:padding="12dp">
 
-        <!-- Improvised Icon Container -->
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/cardIcon"
             android:layout_width="64dp"
@@ -38,7 +37,6 @@
                 android:contentDescription="@string/book_cover_desc" />
         </com.google.android.material.card.MaterialCardView>
 
-        <!-- Book Info with improved typography -->
         <TextView
             android:id="@+id/tvTitle"
             android:layout_width="0dp"
@@ -70,7 +68,6 @@
             app:layout_constraintTop_toBottomOf="@+id/tvTitle"
             tools:text="James Clear" />
 
-        <!-- Minimalist Status Chip -->
         <com.google.android.material.chip.Chip
             android:id="@+id/chipStatus"
             style="@style/Widget.MaterialComponents.Chip.Action"
@@ -87,7 +84,6 @@
             tools:text="Selesai"
             tools:textColor="@android:color/white" />
 
-        <!-- Subtle Navigation Arrow -->
         <ImageView
             android:id="@+id/ivArrow"
             android:layout_width="14dp"

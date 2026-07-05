@@ -50,7 +50,6 @@ class DetailActivity : AppCompatActivity() {
                 binding.tvDetailYear.text = buku.tahun_terbit.toString()
                 binding.chipDetailStatus.text = buku.status_baca
                 
-                // Set status color
                 val statusColor = when (buku.status_baca) {
                     "Selesai" -> ContextCompat.getColor(this@DetailActivity, R.color.status_selesai)
                     "Membaca" -> ContextCompat.getColor(this@DetailActivity, R.color.status_membaca)
@@ -59,14 +58,12 @@ class DetailActivity : AppCompatActivity() {
                 binding.chipDetailStatus.chipBackgroundColor = ColorStateList.valueOf(statusColor)
                 binding.chipDetailStatus.setTextColor(ContextCompat.getColor(this@DetailActivity, android.R.color.white))
 
-                // Show/Hide "Tandai Sudah Baca"
                 if (buku.status_baca == "Selesai") {
                     binding.btnMarkFinished.visibility = View.GONE
                 } else {
                     binding.btnMarkFinished.visibility = View.VISIBLE
                 }
                 
-                // Fetch category name
                 viewModel.allKategori.observe(this@DetailActivity) { kategoriList ->
                     val kategori = kategoriList.find { it.id_kategori == buku.id_kategori }
                     binding.tvDetailCategory.text = kategori?.nama_kategori ?: "Tanpa Kategori"
