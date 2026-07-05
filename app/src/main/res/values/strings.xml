@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">PustakaKu</string>
+    <string name="title">Judul Buku</string>
+    <string name="author">Penulis</string>
+    <string name="year">Tahun Terbit</string>
+    <string name="category">Kategori</string>
+    <string name="status">Status Baca</string>
+    <string name="status_reading_label">Status Membaca</string>
+    <string name="save">SIMPAN DATA</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Hapus</string>
+    <string name="search">Cari Buku...</string>
+    <string name="wishlist">Wishlist</string>
+    <string name="reading">Membaca</string>
+    <string name="reading_filter">Sedang Dibaca</string>
+    <string name="finished">Selesai</string>
+    <string name="all">Semua</string>
+    <string name="confirm_delete">Apakah Anda yakin ingin menghapus buku ini?</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="mark_as_finished">Tandai Sudah Baca</string>
+    <string name="hint_title">Contoh: Petualangan di Pulau Senja</string>
+    <string name="hint_author">Contoh: Raden Arif Nugraha</string>
+    <string name="hint_year">2023</string>
+    <string name="save_disclaimer">Pastikan semua informasi benar sebelum menyimpan. Anda dapat mengedit data nanti dari detail buku.</string>
+    <string name="book_cover_desc">Cover Buku</string>
+</resources>
